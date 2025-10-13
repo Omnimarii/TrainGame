@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2209934a05da1f42af51c956ad82f15, type: 3}
+  m_Name: Theo
+  m_EditorClassIdentifier: 
+  SubjectName: Theo
+  BorderColor: {r: 0.23451404, g: 0.44410068, b: 0.5849056, a: 1}
+  InnerColor: {r: 0.8773585, g: 0.7974098, b: 0.47592562, a: 1}
+  SubjectFace: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
